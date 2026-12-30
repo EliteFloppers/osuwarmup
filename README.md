@@ -1,6 +1,6 @@
 # Pulse — Warmup Studio
 
-[Open Pulse](https://elitefloppers.github.io/osuwarmup/)
+[Open Pulse](https://pulse-osuwarmup.pages.dev/)
 
 A bilingual osu! practice timer. React, Vite and plain CSS, with local Nunito Sans fonts, Lucide icons and an original AI-generated header illustration. No API keys or backend.
 
@@ -18,6 +18,10 @@ Open the local address printed by Vite. Use the language menu at the top right f
 - `npm test` runs the timing and recovery tests.
 - `npm run build` creates a static production build in dist.
 - `npm run preview` serves that build locally.
+
+## Hosting
+
+The standard `dist` build works as a static website. Cloudflare Pages is deployed separately from GitHub Pages. For small-file uploads, run `node scripts/package-pages.js` after building into `dist` and use the resulting `dist-small` folder with Pages Direct Upload. Use a fresh output folder for each build. The optional Pages Worker only reassembles static assets. It does not receive practice data. The standard build needs no Worker.
 
 ## Discipline library
 
